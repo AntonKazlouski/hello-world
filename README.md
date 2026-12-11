@@ -1,4 +1,4 @@
 # hello-world
-hello world repositor
+hello world repository
 
 Modified 12.06.2019
